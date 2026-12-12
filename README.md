@@ -1,9 +1,23 @@
-# CodeAlpha Machine Learning Task Starter Pack
+# Customer Churn Prediction
 
-This repository contains two independent educational ML demonstrations:
-1. House Price Prediction (regression)
-2. Customer Churn Prediction (classification)
+A binary-classification demonstration that estimates whether a customer may leave a service using tenure, monthly charges, and support calls.
 
-Both datasets are synthetic and explicitly intended for demonstration/learning. These are not confirmed CodeAlpha-assigned tasks. Check the task brief before submitting.
+## Run
+```bash
+pip install -r requirements.txt
+python train.py
+```
 
-Each project has its own README, requirements, training script, and data folder.
+The included `data/customers.csv` is **synthetic demonstration data** created for this project. It is not a real customer dataset and model metrics should not be interpreted as business performance.
+
+## Workflow
+1. Load data with pandas.
+2. Split training and test data.
+3. Train a Logistic Regression classifier with feature scaling.
+4. Evaluate using accuracy, precision, recall, F1-score and confusion matrix.
+5. Predict churn for a sample customer.
+
+## Files
+- `data/customers.csv` — synthetic example dataset
+- `train.py` — preprocessing, model training and evaluation
+- `requirements.txt` — dependencies
